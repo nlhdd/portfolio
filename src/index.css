@@ -14,6 +14,7 @@
   --font-display: "Merriweather", serif;
   --font-pixel: "Silkscreen", monospace;
   --font-sans: "Karla", sans-serif;
+  --font-mono: "Jetbrains Mono";
 }
 
 @utility bg-grid {
