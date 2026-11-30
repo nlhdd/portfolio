@@ -73,7 +73,7 @@ export default function Hero() {
         />
       ))}
 				
-      <h1 className="font-display font-light text-4xl md:text-7xl lg:text-6xl text-center text-ink px-6">
+      <h1 className="font-display font-light text-4xl md:text-7xl lg:text-6xl text-center text-denim px-6">
         Nastassja
       </h1>
 			<h1 className="font-display font-light text-4xl md:text-7xl lg:text-7xl text-center text-ink px-6">

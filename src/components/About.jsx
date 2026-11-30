@@ -15,7 +15,7 @@ export default function About() {
           <p className="text-lg leading-relaxed text-justify hyphens-auto text-muted first-letter:float-left first-letter:mr-3 first-letter:font-display first-letter:text-7xl first-letter:leading-[0.75] first-letter:text-ink">
             Née à Paris dans les années 90, j'ai grandi avec l'envie de voyager
             et d'apprendre à chaque instant. Résultat : un master de recherche
-            en études coréennes, de multiples allers-retours à Séoul pour
+            en études coréennes, une licence en Sciences Sociales, une année de thèse, de multiples allers-retours à Séoul pour
             étudier, puis à Dublin pour travailler.
           </p>
 
