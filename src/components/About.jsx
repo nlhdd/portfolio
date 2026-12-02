@@ -2,7 +2,7 @@ import avatar from "../assets/avatar.png"
 
 export default function About() {
   return (
-    <section id="about" className="mx-auto max-w-6xl px-6 py-24 md:px-14">
+   <section id="about" className="snap-start min-h-screen mx-auto max-w-6xl px-6 py-24 md:px-14">
 
       <h2 className="mb-14 font-pixel text-base tracking-widest text-muted">
         QUI SUIS-JE ?

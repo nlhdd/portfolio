@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 1rem;
+}
+
 @theme {
   /* colors */
   --color-paper: #f2eee6;
@@ -14,7 +19,15 @@
   --font-display: "Merriweather", serif;
   --font-pixel: "Silkscreen", monospace;
   --font-sans: "Karla", sans-serif;
-  --font-mono: "Jetbrains Mono";
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* animations */
+  --animate-float: float 2.5s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(6px); }
+  }
 }
 
 @utility bg-grid {
@@ -28,11 +41,4 @@
   background-image:
     linear-gradient(to bottom, var(--color-grid) 1px, transparent 1px);
   background-size: 100% 28px;
-}
-
---animate-float: float 2.5s ease-in-out infinite;
-
-@keyframes float {
-  0%, 100% { transform: translateY(0); }
-  50%      { transform: translateY(6px); }
 }

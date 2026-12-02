@@ -2,7 +2,7 @@ import { projects } from "../data/projects"
 
 export default function Projects() {
   return (
-    <section id="projects" className="mx-auto max-w-6xl px-6 py-24 md:px-14">
+    <section id="projects" className="mx-auto max-w-6xl px-6 pt-24 pb-10 md:px-14">
 
       <h2 className="mb-14 font-pixel text-base tracking-widest text-muted">
         MES PROJETS
@@ -22,7 +22,7 @@ export default function Projects() {
               </span>
 
               <span className="flex-[1_1_18rem]">
-                <span className="block font-display text-2xl">
+                <span className="block font-display text-xl">
                   {project.title}
                   {project.status && (
                     <span className="ml-3 align-middle rounded-full border border-denim px-2 py-0.5 font-mono text-xs uppercase tracking-wider text-denim">
