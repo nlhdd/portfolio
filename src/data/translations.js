@@ -19,7 +19,7 @@ export const translations = {
 			made: "Fait avec amour et patience.",
 			write: "M'écrire",
 			credit: "Avatar créé avec le",
-			creditMid: "de jazzybee · Icône écouteurs par Magnific sur",
+			creditMid: "de jazzybee · Favicon par Magnific sur",
 		},
 	},
 
@@ -41,7 +41,7 @@ export const translations = {
 			made: "Made with love and patience.",
 			write: "Email me",
 			credit: "Avatar made with the",
-			creditMid: "by jazzybee · Headphones icon by Magnific on",
+			creditMid: "by jazzybee · Favicon by Magnific on",
 		},
 	},
 }
