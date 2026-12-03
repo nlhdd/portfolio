@@ -12,4 +12,4 @@ Take whatever code is useful. The cursors, the favicon, the photos and the drawi
 
 ## DEMO 
 
-[Here] (https://ndd-portfolio.netlify.app/)
+[Here](https://ndd-portfolio.netlify.app/)
