@@ -1,6 +1,6 @@
 export const translations = {
 	fr: {
-		nav: { about: "Qui suis-je ?", projects: "Mes projets", contact: "Contact" },
+		nav: { about: "Qui suis-je ?", projects: "Projets", contact: "Contact" },
 		hero: {
 			role: "développeuse full stack junior",
 			scroll: "↓ scroll",
