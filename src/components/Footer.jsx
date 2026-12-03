@@ -43,14 +43,7 @@ export default function Footer({ t }) {
           Stardew Valley Character Creator
         </a>{" "}
         {t.footer.creditMid}{" "}
-        <a
-          href="https://www.flaticon.com/fr/icone-gratuite/ecouteurs_12065311"
-          target="_blank"
-          rel="noreferrer"
-          className="underline underline-offset-2 hover:text-denim"
-        >
-          Flaticon
-        </a>
+        
         <br />
         Paris · 2026
       </p>

@@ -42,3 +42,11 @@ html {
     linear-gradient(to bottom, var(--color-grid) 1px, transparent 1px);
   background-size: 100% 28px;
 }
+
+body {
+  cursor: url("/cursor.png") 16 16, auto;
+}
+
+a, button {
+  cursor: url("/cursor_pointer.png") 16 16, pointer;
+}
